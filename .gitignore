@@ -1,0 +1,48 @@
+/target
+# === Rust build artifacts ===
+/target/
+/debug/
+/release/
+
+# === Cargo related ===
+**/*.rs.bk
+Cargo.lock
+# (keep Cargo.lock if this is an application, remove if a library)
+
+# === IDE / Editor ===
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (CLion, IntelliJ Rust)
+.idea/
+
+# === Logs and temp files ===
+*.log
+*.tmp
+*.bak
+
+# === System / OS ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# === Windows-specific ===
+*.exe
+*.pdb
+*.dll
+*.lib
+*.obj
+
+# === Environment files ===
+.env
+.env.*
+
+# === Node / Frontend (if you add web interface later) ===
+node_modules/
+dist/
+build/
+
+# === Misc ===
+/*.old
